@@ -60,3 +60,4 @@ git switch -c dev   # 新建并切换分支
 git switch main     # 切回主分支
 git merge dev       # 合并
 ```
+这是一个用于学习 Git 与 GitHub 的 Python ETL 示例项目。
